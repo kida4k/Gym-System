@@ -34,7 +34,7 @@ Change the demo credentials before using the app beyond a classroom demonstratio
 
 ## Groq AI setup
 
-Set the `GROQ_API_KEY` environment variable before starting the app, or enter the key in the AI Coach screen. The app uses Groq's OpenAI-compatible endpoint and the `llama-3.3-70b-versatile` model. The key entered in the screen is held in memory for the current app session; it is not stored in the repository or database.
+Set the `GROQ_API_KEY` environment variable before starting the app, or enter the key in the AI Coach screen. The app uses Groq's OpenAI-compatible endpoint and the `openai/gpt-oss-20b` model. The key entered in the screen is held in memory for the current app session; it is not stored in the repository or database.
 
 Windows Command Prompt (for the current terminal session):
 
