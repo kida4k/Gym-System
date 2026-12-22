@@ -11,7 +11,7 @@ import requests
 APP_NAME = "IRONCLAD | GYM MANAGEMENT"
 DB_PATH = "gym_management.db"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-20b"
 
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("dark-blue")
